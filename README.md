@@ -142,9 +142,6 @@ Lower the divisor for more particles, raise it for fewer.
 
 ---
 
-## 📄 License
-
-MIT — use it however you like.
 
 ---
 
